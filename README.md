@@ -26,6 +26,8 @@ user/
 
 to run spark:
 
-spark-submit --master local[2] preprocess.py
+spark-submit --master local[2] --conf spark.log.level=ERROR  preprocess.py
 
-test my github
+preprocess.py reads files from folder 2016 and makes a dataframe of records that are retrieved.
+
+
